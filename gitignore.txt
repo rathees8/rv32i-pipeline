@@ -1,0 +1,10 @@
+build/
+obj_dir/
+*.fst
+*.vcd
+*.o
+*.bin
+*.elf
+# Gowin project output
+impl/
+*.gprj.user
